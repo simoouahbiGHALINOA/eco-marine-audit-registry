@@ -1,0 +1,12 @@
+[package]
+name = "eco-marine-audit-registry"
+version = "1.0.0"
+edition = "2024"
+
+[lib]
+name = "eco_marine_audit_registry"
+path = "src/lib.rs"
+
+[[bin]]
+name = "eco-marine-audit-registry"
+path = "src/main.rs"
